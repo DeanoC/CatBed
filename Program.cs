@@ -1,0 +1,13 @@
+using System;
+using System.Windows.Forms;
+
+internal static class Program
+{
+    [STAThread]
+    private static void Main()
+    {
+        ApplicationConfiguration.Initialize();
+        using var context = new TrayAppContext();
+        Application.Run(context);
+    }
+}
